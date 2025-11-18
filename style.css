@@ -1,0 +1,16 @@
+#cd {
+  width: 600px;
+  animation: spin 5s linear infinite;
+  animation-play-state: paused;
+  
+}
+
+#cd.active {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
